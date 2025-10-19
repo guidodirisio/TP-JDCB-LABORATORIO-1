@@ -1,0 +1,21 @@
+package excepciones;
+
+public class ServiceException extends Exception {
+
+    public ServiceException() {
+        super();
+    }
+
+    public ServiceException(String message) {
+        super(message);
+    }
+
+    // ¡Este es el constructor que tu MedicoServicio.java necesita!
+    public ServiceException(String message, Throwable cause) {
+        super(message, cause);
+    }
+
+    public ServiceException(Throwable cause) {
+        super(cause);
+    }
+}
